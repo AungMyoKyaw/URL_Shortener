@@ -1,15 +1,31 @@
 {
-  "name": "url_shortener",
+  "name": "url-shortener",
   "version": "1.0.0",
-  "description": "url shortener",
+  "description": "A simple URL shortener service built with Node.js, Express, and MongoDB",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "url",
+    "shortener",
+    "url-shortener",
+    "express",
+    "mongodb",
+    "nodejs"
+  ],
   "author": "Aung Myo Kyaw",
   "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aungmyokyaw/URL_Shortener.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aungmyokyaw/URL_Shortener/issues"
+  },
+  "homepage": "https://github.com/aungmyokyaw/URL_Shortener#readme",
   "dependencies": {
     "express": "^4.14.0",
     "mongodb": "^2.2.10",
